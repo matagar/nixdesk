@@ -200,9 +200,9 @@ jobs:
             --volume "/opt/artifacts:/opt/artifacts"
           shell: /bin/bash
           install: |
-            # Ubuntu 18.04 (bionic) está EOL: sus repos se movieron a old-releases.
-            # Sin esto, apt no encuentra los paquetes y el build falla al instalar deps.
-            sed -i -E 's|https?://(archive\|security\|[a-z]{2}\.archive)\.ubuntu\.com/ubuntu|http://old-releases.ubuntu.com/ubuntu|g' /etc/apt/sources.list
+            # Los repos de Ubuntu a veces no responden desde el runner (timeouts de conexión):
+            # apt reintenta antes de dar el índice por perdido.
+            echo 'Acquire::Retries "5";' > /etc/apt/apt.conf.d/80-reintentos
             apt-get update -y
             echo -e "installing deps"
             apt-get install -y \
