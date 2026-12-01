@@ -128,6 +128,15 @@ class ServerModel with ChangeNotifier {
 
   List<Client> get clients => _clients;
 
+  // NixDesk: ¿hay alguna conexión viva que deba abrir la ventana de conexiones?
+  // Solo la abren las que toman la pantalla (control de pantalla o cámara) y las
+  // que todavía esperan que alguien las apruebe (modo "aceptar"). Terminal,
+  // archivos y túnel ya autorizados —el trabajo por detrás— no la abren. En el
+  // soporte desatendido la conexión llega autorizada por contraseña, así que no
+  // aparece ningún cartel.
+  bool get algunaTomaPantalla => _clients
+      .any((c) => !c.disconnected && (c.tomaPantalla || !c.authorized));
+
   final controller = ScrollController();
 
   WeakReference<FFI> parent;
@@ -172,7 +181,11 @@ class ServerModel with ChangeNotifier {
             }
           } else {
             _zeroClientLengthCounter = 0;
-            if (!hideCm) showCmWindow();
+            if (!hideCm && algunaTomaPantalla) {
+              showCmWindow();
+            } else if (!algunaTomaPantalla) {
+              hideCmWindow();
+            }
           }
         }
       }
@@ -522,8 +535,10 @@ class ServerModel with ChangeNotifier {
     if (desktopType == DesktopType.cm) {
       if (_clients.isEmpty) {
         hideCmWindow();
-      } else if (!hideCm) {
+      } else if (!hideCm && algunaTomaPantalla) {
         showCmWindow();
+      } else if (!algunaTomaPantalla) {
+        hideCmWindow();
       }
     }
     if (_clients.length != oldClientLenght) {
@@ -566,7 +581,7 @@ class ServerModel with ChangeNotifier {
         _clients.removeAt(index_disconnected);
         tabController.remove(index_disconnected);
       }
-      if (desktopType == DesktopType.cm && !hideCm) {
+      if (desktopType == DesktopType.cm && !hideCm && algunaTomaPantalla) {
         showCmWindow();
       }
       scrollToBottom();
@@ -586,10 +601,11 @@ class ServerModel with ChangeNotifier {
         onTap: () {},
         page: desktop.buildConnectionCard(client)));
     Future.delayed(Duration.zero, () async {
-      if (!hideCm) windowOnTop(null);
+      // NixDesk: solo las conexiones que toman la pantalla traen la ventana al frente.
+      if (!hideCm && client.tomaPantalla) windowOnTop(null);
     });
     // Only do the hidden task when on Desktop.
-    if (client.authorized && isDesktop) {
+    if (client.authorized && isDesktop && client.tomaPantalla) {
       cmHiddenTimer = Timer(const Duration(seconds: 3), () {
         if (!hideCm) windowManager.minimize();
         cmHiddenTimer = null;
@@ -897,6 +913,14 @@ class Client {
     } else {
       return ClientType.remote;
     }
+  }
+
+  // NixDesk: una conexión que muestra lo que la persona tiene delante (control de
+  // pantalla o cámara). El trabajo por detrás —terminal, archivos, túnel— no toma
+  // la pantalla y no abre la ventana de conexiones.
+  bool get tomaPantalla {
+    final t = type_();
+    return t == ClientType.remote || t == ClientType.camera;
   }
 }
 

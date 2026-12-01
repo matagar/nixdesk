@@ -291,11 +291,12 @@ void runConnectionManagerScreen() async {
   );
   final hide = await bind.cmGetConfig(name: "hide_cm") == 'true';
   gFFI.serverModel.hideCm = hide;
-  if (hide) {
-    await hideCmWindow(isStartup: true);
-  } else {
-    await showCmWindow(isStartup: true);
-  }
+  // NixDesk: el gestor de conexiones arranca siempre oculto. La ventana la muestra
+  // la lógica reactiva (timer de 500 ms y addConnection) solo cuando hay una
+  // conexión que toma la pantalla —control de pantalla o cámara—. Así la terminal,
+  // la terminal de administrador, la transferencia de archivos y el túnel trabajan
+  // por detrás sin abrir ningún cartel. Con hide_cm no se muestra nunca.
+  await hideCmWindow(isStartup: true);
   setResizable(false);
   // Start the uni links handler and redirect links to Native, not for Flutter.
   listenUniLinks(handleByFlutter: false);
