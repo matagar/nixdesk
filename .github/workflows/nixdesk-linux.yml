@@ -16,7 +16,7 @@ env:
   FLUTTER_VERSION: "3.24.5"
   VCPKG_BINARY_SOURCES: "clear;x-gha,readwrite"
   VCPKG_COMMIT_ID: "9e593bb18ea69cc5095e012465dcd675a822ed0d"
-  VERSION: "1.5.3"
+  VERSION: "1.5.4"
   # Marca y servidor propio. La clave es la pública del servidor (no es un secreto).
   NIXDESK_APP_NAME: "NixDesk"
   NIXDESK_PACKAGE_NAME: "nixdesk"
@@ -283,7 +283,7 @@ jobs:
             pushd /workspace
             export CARGO_INCREMENTAL=0
             export DEB_ARCH=${{ env.DEB_ARCH }}
-            python3 ./build.py --flutter --skip-cargo
+            python3 ./build.py --flutter --skip-cargo --no-drm
             mv "${{ env.NIXDESK_PACKAGE_NAME }}-${{ env.VERSION }}.deb" "${{ env.NIXDESK_PACKAGE_NAME }}-${{ env.VERSION }}-${{ env.ARCH }}.deb"
 
       # Control del paquete: nombre, sin conflicto con `rustdesk`, sin rutas compartidas
