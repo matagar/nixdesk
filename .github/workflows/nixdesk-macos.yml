@@ -156,7 +156,16 @@ jobs:
 
       - name: Install build runtime
         run: |
-          brew install llvm create-dmg
+          # Homebrew ya no trae LLVM compilado para Intel y lo arma desde el fuente (horas).
+          # Solo hace falta libclang, para bindgen: en Intel se usa el de Xcode.
+          if [ "${{ matrix.job.arch }}" = "x86_64" ]; then
+              brew install create-dmg
+              libclang="$(xcode-select -p)/Toolchains/XcodeDefault.xctoolchain/usr/lib"
+              test -f "$libclang/libclang.dylib"
+              echo "LIBCLANG_PATH=$libclang" >> "$GITHUB_ENV"
+          else
+              brew install llvm create-dmg
+          fi
           # pkg-config is handled in a separate step, because it may be already installed by `macos-latest`(14.7.1) runner
           if command -v pkg-config &>/dev/null; then
               echo "pkg-config is already installed"
