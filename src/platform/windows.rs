@@ -1747,7 +1747,9 @@ copy /Y \"{tmp_path}\\Uninstall {app_name}.lnk\" \"{start_menu}\\\"
         );
         reg_value_start_menu_shortcuts = "1".to_owned();
     }
-    let install_printer = options.contains("printer") && is_win_10_or_greater();
+    // NixDesk no incluye el driver de impresora remota. Si el equipo la tenía de una
+    // versión anterior, la instalación la quita.
+    let install_printer = false;
     if install_printer {
         reg_value_printer = "1".to_owned();
     }

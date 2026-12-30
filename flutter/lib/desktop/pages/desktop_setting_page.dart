@@ -75,7 +75,8 @@ class DesktopSettingPage extends StatefulWidget {
       SettingsTabKey.network,
     if (!bind.isIncomingOnly()) SettingsTabKey.display,
     if (!bind.isDisableAccount()) SettingsTabKey.account,
-    if (isWindows &&
+    if (kNixImpresoraRemota &&
+        isWindows &&
         !bind.isDisableSettings() &&
         bind.mainGetBuildinOption(key: kOptionHideRemotePrinterSetting) != 'Y')
       SettingsTabKey.printer,
@@ -1259,7 +1260,7 @@ class _SafetyState extends State<_Safety> with AutomaticKeepAliveClientMixin {
             _OptionCheckBox(
                 context, 'Enable keyboard/mouse', kOptionEnableKeyboard,
                 enabled: enabled, fakeValue: fakeValue),
-            if (isWindows)
+            if (kNixImpresoraRemota && isWindows)
               _OptionCheckBox(
                   context, 'Enable remote printer', kOptionEnableRemotePrinter,
                   enabled: enabled, fakeValue: fakeValue),
@@ -2713,6 +2714,12 @@ class _AboutState extends State<_About> {
                             'Copyright © ${DateTime.now().toString().substring(0, 4)} Purslane Tech Pte. Ltd.\n$license',
                             style: const TextStyle(color: NixColor.niebla),
                           ),
+                          // Lo pide la licencia del driver de monitor virtual.
+                          if (isWindows)
+                            const Text(
+                              'usbmmidd: Copyright 2014-2021 Amyuni Technologies Inc. (https://www.amyuni.com)',
+                              style: TextStyle(color: NixColor.niebla),
+                            ).marginOnly(top: 10),
                         ],
                       ),
                     ),
