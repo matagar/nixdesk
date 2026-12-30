@@ -308,7 +308,7 @@ packages:
       path: "."
       ref: bd6b5b41254e57c5bcece202ebfb234de63e6487
       resolved-ref: bd6b5b41254e57c5bcece202ebfb234de63e6487
-      url: "https://github.com/rustdesk-org/Dash-Chat-2"
+      url: "https://github.com/matagar/nixdesk-dep-dash-chat-2"
     source: git
     version: "0.0.18"
   dbus:
@@ -341,7 +341,7 @@ packages:
       path: "."
       ref: 27d0a46fcff13153b46e0777fe92ff03a5834286
       resolved-ref: 27d0a46fcff13153b46e0777fe92ff03a5834286
-      url: "https://github.com/rustdesk-org/rustdesk_desktop_multi_window"
+      url: "https://github.com/matagar/nixdesk-dep-rustdesk-desktop-multi-window"
     source: git
     version: "0.1.0"
   device_info_plus:
@@ -382,7 +382,7 @@ packages:
       path: "."
       ref: "24cb88413fa5181d949ddacbb30a65d5c459e7d9"
       resolved-ref: "24cb88413fa5181d949ddacbb30a65d5c459e7d9"
-      url: "https://github.com/rustdesk-org/dynamic_layouts.git"
+      url: "https://github.com/matagar/nixdesk-dep-dynamic-layouts"
     source: git
     version: "0.0.1+1"
   equatable:
@@ -532,7 +532,7 @@ packages:
       path: "."
       ref: db63b785c38153603e9fb84b50d3ec46f0d7e05e
       resolved-ref: db63b785c38153603e9fb84b50d3ec46f0d7e05e
-      url: "https://github.com/rustdesk-org/flutter_custom_cursor"
+      url: "https://github.com/matagar/nixdesk-dep-flutter-custom-cursor"
     source: git
     version: "0.0.3"
   flutter_gpu_texture_renderer:
@@ -541,7 +541,7 @@ packages:
       path: "."
       ref: "08a471bb8ceccdd50483c81cdfa8b81b07b14b87"
       resolved-ref: "08a471bb8ceccdd50483c81cdfa8b81b07b14b87"
-      url: "https://github.com/rustdesk-org/flutter_gpu_texture_renderer"
+      url: "https://github.com/matagar/nixdesk-dep-flutter-gpu-texture-renderer"
     source: git
     version: "0.0.1"
   flutter_keyboard_visibility:
@@ -1330,7 +1330,7 @@ packages:
       path: "."
       ref: "42797e0f03141dc2b585f76c64a13974508058b4"
       resolved-ref: "42797e0f03141dc2b585f76c64a13974508058b4"
-      url: "https://github.com/rustdesk-org/flutter_texture_rgba_renderer"
+      url: "https://github.com/matagar/nixdesk-dep-flutter-texture-rgba-renderer"
     source: git
     version: "0.0.16"
   timing:
@@ -1371,7 +1371,7 @@ packages:
       path: uni_links
       ref: f416118d843a7e9ed117c7bb7bdc2deda5a9e86f
       resolved-ref: f416118d843a7e9ed117c7bb7bdc2deda5a9e86f
-      url: "https://github.com/rustdesk-org/uni_links"
+      url: "https://github.com/matagar/nixdesk-dep-uni-links"
     source: git
     version: "0.5.1"
   uni_links_desktop:
@@ -1628,7 +1628,7 @@ packages:
       path: "."
       ref: cf4aef0512092fad9344a27ffe1c47ad83269dfc
       resolved-ref: cf4aef0512092fad9344a27ffe1c47ad83269dfc
-      url: "https://github.com/rustdesk-org/window_manager"
+      url: "https://github.com/matagar/nixdesk-dep-window-manager"
     source: git
     version: "0.3.6"
   window_size:
@@ -1637,7 +1637,7 @@ packages:
       path: "plugins/window_size"
       ref: "51e67ce047c72b26810b99e8473ddb44612fe356"
       resolved-ref: "51e67ce047c72b26810b99e8473ddb44612fe356"
-      url: "https://github.com/21pages/flutter-desktop-embedding.git"
+      url: "https://github.com/matagar/nixdesk-dep-flutter-desktop-embedding"
     source: git
     version: "0.1.0"
   xdg_directories:

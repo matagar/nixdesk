@@ -16,3 +16,233 @@ rustflags = [
 #]
 [net]
 git-fetch-with-cli = true
+
+# >>> copias propias (generado por .github/scripts/nixdesk-dependencias.py)
+[source."nixdesk-dep-x11-rs-original"]
+git = "https://github.com/bjornsnoen/x11-rs"
+replace-with = "nixdesk-dep-x11-rs"
+[source."nixdesk-dep-x11-rs"]
+git = "https://github.com/matagar/nixdesk-dep-x11-rs"
+rev = "c2e9bfaa7b196938f8700245564d8ac5d447786a"
+[source."nixdesk-dep-cacao-original"]
+git = "https://github.com/clslaid/cacao"
+branch = "feat/set-file-urls"
+replace-with = "nixdesk-dep-cacao"
+[source."nixdesk-dep-cacao"]
+git = "https://github.com/matagar/nixdesk-dep-cacao"
+rev = "05e1536b0b43aaae308ec72c0eed703e875b7b95"
+[source."nixdesk-dep-x11-clipboard-original"]
+git = "https://github.com/clslaid/x11-clipboard"
+branch = "feat/store-batch"
+replace-with = "nixdesk-dep-x11-clipboard"
+[source."nixdesk-dep-x11-clipboard"]
+git = "https://github.com/matagar/nixdesk-dep-x11-clipboard"
+rev = "5fc2e73bc01ada3681159b34cf3ea8f0d14cd904"
+[source."nixdesk-dep-core-foundation-rs-original"]
+git = "https://github.com/madsmtm/core-foundation-rs.git"
+rev = "7d593d016175755e492a92ef89edca68ac3bd5cd"
+replace-with = "nixdesk-dep-core-foundation-rs"
+[source."nixdesk-dep-core-foundation-rs"]
+git = "https://github.com/matagar/nixdesk-dep-core-foundation-rs"
+rev = "7d593d016175755e492a92ef89edca68ac3bd5cd"
+[source."nixdesk-dep-the-fat-controller-original"]
+git = "https://github.com/rustdesk-org/The-Fat-Controller"
+branch = "history/rebase_upstream_20240722"
+replace-with = "nixdesk-dep-the-fat-controller"
+[source."nixdesk-dep-the-fat-controller"]
+git = "https://github.com/matagar/nixdesk-dep-the-fat-controller"
+rev = "78bb80a8e596e4c14ae57c8448f5fca75f91f2b0"
+[source."nixdesk-dep-android-wakelock-original"]
+git = "https://github.com/rustdesk-org/android-wakelock"
+replace-with = "nixdesk-dep-android-wakelock"
+[source."nixdesk-dep-android-wakelock"]
+git = "https://github.com/matagar/nixdesk-dep-android-wakelock"
+rev = "d0292e5a367e627c4fa6f1ca6bdfad005dca7d90"
+[source."nixdesk-dep-arboard-original"]
+git = "https://github.com/rustdesk-org/arboard"
+replace-with = "nixdesk-dep-arboard"
+[source."nixdesk-dep-arboard"]
+git = "https://github.com/matagar/nixdesk-dep-arboard"
+rev = "c7d5781f563176df9efd8df6287e823fb1b9bed5"
+[source."nixdesk-dep-clipboard-master-original"]
+git = "https://github.com/rustdesk-org/clipboard-master"
+replace-with = "nixdesk-dep-clipboard-master"
+[source."nixdesk-dep-clipboard-master"]
+git = "https://github.com/matagar/nixdesk-dep-clipboard-master"
+rev = "522fafb65edfe7939cf63fa797f916569ecab595"
+[source."nixdesk-dep-confy-original"]
+git = "https://github.com/rustdesk-org/confy"
+replace-with = "nixdesk-dep-confy"
+[source."nixdesk-dep-confy"]
+git = "https://github.com/matagar/nixdesk-dep-confy"
+rev = "83db9ec19a2f97e9718aef69e4fc5611bb382479"
+[source."nixdesk-dep-cpal-original"]
+git = "https://github.com/rustdesk-org/cpal"
+branch = "osx-screencapturekit"
+replace-with = "nixdesk-dep-cpal"
+[source."nixdesk-dep-cpal"]
+git = "https://github.com/matagar/nixdesk-dep-cpal"
+rev = "3361bd6aa877e110f6df6cd98dc7c7f6427cb79b"
+[source."nixdesk-dep-default-net-original"]
+git = "https://github.com/rustdesk-org/default_net"
+replace-with = "nixdesk-dep-default-net"
+[source."nixdesk-dep-default-net"]
+git = "https://github.com/matagar/nixdesk-dep-default-net"
+rev = "78f8f70cd85151a3a2c4a3230d80d5272703c02e"
+[source."nixdesk-dep-evdev-original"]
+git = "https://github.com/rustdesk-org/evdev"
+replace-with = "nixdesk-dep-evdev"
+[source."nixdesk-dep-evdev"]
+git = "https://github.com/matagar/nixdesk-dep-evdev"
+rev = "cec616e37790293d2cd2aa54a96601ed6b1b35a9"
+[source."nixdesk-dep-fuser-original"]
+git = "https://github.com/rustdesk-org/fuser"
+branch = "refact/tag-0.16.0-cargo-1.75.0"
+replace-with = "nixdesk-dep-fuser"
+[source."nixdesk-dep-fuser"]
+git = "https://github.com/matagar/nixdesk-dep-fuser"
+rev = "a3c0babe4a533f8dbcff5bce59ae7f2424b8d877"
+[source."nixdesk-dep-impersonate-system-original"]
+git = "https://github.com/rustdesk-org/impersonate-system"
+replace-with = "nixdesk-dep-impersonate-system"
+[source."nixdesk-dep-impersonate-system"]
+git = "https://github.com/matagar/nixdesk-dep-impersonate-system"
+rev = "2f429010a5a10b1fe5eceb553c6672fd53d20167"
+[source."nixdesk-dep-kcp-sys-original"]
+git = "https://github.com/rustdesk-org/kcp-sys"
+branch = "rustdesk-patches"
+replace-with = "nixdesk-dep-kcp-sys"
+[source."nixdesk-dep-kcp-sys"]
+git = "https://github.com/matagar/nixdesk-dep-kcp-sys"
+rev = "938eda3e5e9757a612385503af7a6cb1189b2cdd"
+[source."nixdesk-dep-keepawake-rs-original"]
+git = "https://github.com/rustdesk-org/keepawake-rs"
+replace-with = "nixdesk-dep-keepawake-rs"
+[source."nixdesk-dep-keepawake-rs"]
+git = "https://github.com/matagar/nixdesk-dep-keepawake-rs"
+rev = "64d568586dd16551d02120e19668d2b0fec8e3c9"
+[source."nixdesk-dep-machine-uid-original"]
+git = "https://github.com/rustdesk-org/machine-uid"
+replace-with = "nixdesk-dep-machine-uid"
+[source."nixdesk-dep-machine-uid"]
+git = "https://github.com/matagar/nixdesk-dep-machine-uid"
+rev = "381ff579c1dc3a6c54db9dfec47c44bcb0246542"
+[source."nixdesk-dep-magnum-opus-original"]
+git = "https://github.com/rustdesk-org/magnum-opus"
+replace-with = "nixdesk-dep-magnum-opus"
+[source."nixdesk-dep-magnum-opus"]
+git = "https://github.com/matagar/nixdesk-dep-magnum-opus"
+rev = "588c6e1f9ed50c3a01fa64f3bd3e7cdb0378a114"
+[source."nixdesk-dep-netdev-original"]
+git = "https://github.com/rustdesk-org/netdev"
+branch = "rustdesk-0.22"
+replace-with = "nixdesk-dep-netdev"
+[source."nixdesk-dep-netdev"]
+git = "https://github.com/matagar/nixdesk-dep-netdev"
+rev = "cda9ab9d65b7c9e5d455d4300187d3fb96a542ab"
+[source."nixdesk-dep-nokhwa-original"]
+git = "https://github.com/rustdesk-org/nokhwa.git"
+branch = "fix_from_raw_parts"
+replace-with = "nixdesk-dep-nokhwa"
+[source."nixdesk-dep-nokhwa"]
+git = "https://github.com/matagar/nixdesk-dep-nokhwa"
+rev = "f149b074d081004920495f04444503a2379ca795"
+[source."nixdesk-dep-parity-tokio-ipc-original"]
+git = "https://github.com/rustdesk-org/parity-tokio-ipc"
+replace-with = "nixdesk-dep-parity-tokio-ipc"
+[source."nixdesk-dep-parity-tokio-ipc"]
+git = "https://github.com/matagar/nixdesk-dep-parity-tokio-ipc"
+rev = "d0ae39bffe5d5a3e8d82a1b6bcb1ca5a9b2f1c01"
+[source."nixdesk-dep-pulsectl-original"]
+git = "https://github.com/rustdesk-org/pulsectl"
+replace-with = "nixdesk-dep-pulsectl"
+[source."nixdesk-dep-pulsectl"]
+git = "https://github.com/matagar/nixdesk-dep-pulsectl"
+rev = "d2ec086b5770dce934a66956364d09df8cc9484c"
+[source."nixdesk-dep-rdev-original"]
+git = "https://github.com/rustdesk-org/rdev"
+replace-with = "nixdesk-dep-rdev"
+[source."nixdesk-dep-rdev"]
+git = "https://github.com/matagar/nixdesk-dep-rdev"
+rev = "bfb285414f04be94a98063e645c334a9966758ea"
+[source."nixdesk-dep-rust-sciter-original"]
+git = "https://github.com/rustdesk-org/rust-sciter"
+branch = "dyn"
+replace-with = "nixdesk-dep-rust-sciter"
+[source."nixdesk-dep-rust-sciter"]
+git = "https://github.com/matagar/nixdesk-dep-rust-sciter"
+rev = "5322f3a755a0e6bf999fbc60d1efc35246c0f821"
+[source."nixdesk-dep-rust-webm-original"]
+git = "https://github.com/rustdesk-org/rust-webm"
+replace-with = "nixdesk-dep-rust-webm"
+[source."nixdesk-dep-rust-webm"]
+git = "https://github.com/matagar/nixdesk-dep-rust-webm"
+rev = "d2c4d3ac133c7b0e4c0f656da710b48391981e64"
+[source."nixdesk-dep-sysinfo-original"]
+git = "https://github.com/rustdesk-org/sysinfo"
+branch = "rlim_max"
+replace-with = "nixdesk-dep-sysinfo"
+[source."nixdesk-dep-sysinfo"]
+git = "https://github.com/matagar/nixdesk-dep-sysinfo"
+rev = "90b1705d909a4902dbbbdea37ee64db17841077d"
+[source."nixdesk-dep-tao-original"]
+git = "https://github.com/rustdesk-org/tao"
+branch = "dev"
+replace-with = "nixdesk-dep-tao"
+[source."nixdesk-dep-tao"]
+git = "https://github.com/matagar/nixdesk-dep-tao"
+rev = "74684bd8b7f565a0edf9412f7403f6433f0d5efb"
+[source."nixdesk-dep-tokio-socks-original"]
+git = "https://github.com/rustdesk-org/tokio-socks"
+replace-with = "nixdesk-dep-tokio-socks"
+[source."nixdesk-dep-tokio-socks"]
+git = "https://github.com/matagar/nixdesk-dep-tokio-socks"
+rev = "bdb9aa3de5bac41602d0742b8ef6bbc6bfebd127"
+[source."nixdesk-dep-tokio-tungstenite-original"]
+git = "https://github.com/rustdesk-org/tokio-tungstenite"
+rev = "c241b11b03de4881faf1ecd2fe6e867c92f3013b"
+replace-with = "nixdesk-dep-tokio-tungstenite"
+[source."nixdesk-dep-tokio-tungstenite"]
+git = "https://github.com/matagar/nixdesk-dep-tokio-tungstenite"
+rev = "c241b11b03de4881faf1ecd2fe6e867c92f3013b"
+[source."nixdesk-dep-tungstenite-rs-original"]
+git = "https://github.com/rustdesk-org/tungstenite-rs"
+rev = "efce47e5364f00a63302cf07ab1fb13ded478914"
+replace-with = "nixdesk-dep-tungstenite-rs"
+[source."nixdesk-dep-tungstenite-rs"]
+git = "https://github.com/matagar/nixdesk-dep-tungstenite-rs"
+rev = "efce47e5364f00a63302cf07ab1fb13ded478914"
+[source."nixdesk-dep-wallpaper.rs-original"]
+git = "https://github.com/rustdesk-org/wallpaper.rs"
+replace-with = "nixdesk-dep-wallpaper.rs"
+[source."nixdesk-dep-wallpaper.rs"]
+git = "https://github.com/matagar/nixdesk-dep-wallpaper.rs"
+rev = "ce4a0cd3f58327c7cc44d15a63706fb0c022bacf"
+[source."nixdesk-dep-webrtc-original"]
+git = "https://github.com/rustdesk-org/webrtc"
+rev = "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63"
+replace-with = "nixdesk-dep-webrtc"
+[source."nixdesk-dep-webrtc"]
+git = "https://github.com/matagar/nixdesk-dep-webrtc"
+rev = "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63"
+[source."nixdesk-dep-wezterm-original"]
+git = "https://github.com/rustdesk-org/wezterm"
+branch = "rustdesk/pty_based_0.8.1"
+replace-with = "nixdesk-dep-wezterm"
+[source."nixdesk-dep-wezterm"]
+git = "https://github.com/matagar/nixdesk-dep-wezterm"
+rev = "a181db18cbd59fc797ad5f34a06569de3dfab927"
+[source."nixdesk-dep-tray-icon-original"]
+git = "https://github.com/tauri-apps/tray-icon"
+replace-with = "nixdesk-dep-tray-icon"
+[source."nixdesk-dep-tray-icon"]
+git = "https://github.com/matagar/nixdesk-dep-tray-icon"
+rev = "0a5835b0e6828e37a1f781de9c2d671ae7a939e6"
+[source."nixdesk-dep-cidre-original"]
+git = "https://github.com/yury/cidre.git"
+rev = "f05c428"
+replace-with = "nixdesk-dep-cidre"
+[source."nixdesk-dep-cidre"]
+git = "https://github.com/matagar/nixdesk-dep-cidre"
+rev = "f05c4288f9870c9fab53272ddafd6ec01c7b2dbf"
+# <<< copias propias

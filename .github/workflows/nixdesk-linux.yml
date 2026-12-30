@@ -186,7 +186,7 @@ jobs:
 
       # Sin `githubToken`: la acción compila la imagen en el momento y no la publica
       # como paquete en ghcr.io de la cuenta.
-      - uses: rustdesk-org/run-on-arch-action@d3fcfbb632b84cf7f6bc772bfaaa2c2f4f8789a8 # no release tag; commit 2026-05-26
+      - uses: matagar/nixdesk-dep-run-on-arch-action@d3fcfbb632b84cf7f6bc772bfaaa2c2f4f8789a8 # no release tag; commit 2026-05-26
         name: Build nixdesk
         id: vcpkg
         with:

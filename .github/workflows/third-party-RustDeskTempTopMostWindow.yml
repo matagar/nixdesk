@@ -52,7 +52,7 @@ jobs:
 
       - name: Download the source code
         run: |
-          git clone https://github.com/rustdesk-org/RustDeskTempTopMostWindow RustDeskTempTopMostWindow
+          git clone https://github.com/matagar/nixdesk-dep-rustdesktemptopmostwindow RustDeskTempTopMostWindow
 
       - name: Checkout the pinned commit
         run: |
